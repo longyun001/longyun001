@@ -8,6 +8,10 @@
 
 ## 从柜台到家里
 
+| 小金店 | NAS导航 | 家庭保险核对 |
+| :---: | :---: | :---: |
+| [![小金店](screenshots/1.png)](screenshots/1.png) | [![NAS导航](screenshots/2.png)](screenshots/2.png) | [![家庭保险核对](screenshots/3.png)](screenshots/3.png) |
+
 | 项目 | 我想解决的问题 | 主要技术 |
 | :--- | :--- | :--- |
 | **[小金店](https://github.com/longyun001/xiaojindian)** | 金价变了，怎么查回这件旧料当时的收购成本？ | Vue 3 · Node.js · SQLite |
